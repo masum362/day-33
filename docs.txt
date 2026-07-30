@@ -1,0 +1,6 @@
+event
+inline vs internal vs external event
+addEventListener
+event bubbling and propagation and event delegation
+mini project: akta form baniye seta theke input gular value niye than alert a show koranu
+
